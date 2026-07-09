@@ -6,6 +6,7 @@ from .role_permission import RolePermission
 from .user_branch import UserBranch
 from .product import Product
 from .product_category import ProductCategory
+from .category import Category  
 from .product_variant import ProductVariant
 from .order import Order
 from .order_item import OrderItem
